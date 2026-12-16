@@ -1,0 +1,6 @@
+# The wireless receiver, as Roccat and as Turtle Beach
+[Device]
+Name=Roccat Kone XP Air
+DeviceMatch=usb:1e7d:2cb6;usb:10f5:5017
+DeviceType=mouse
+Driver=roccat-kone-xp-air
