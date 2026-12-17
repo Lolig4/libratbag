@@ -284,7 +284,7 @@ openinput_info_supported_function_pages(struct ratbag_device *device,
 
 	*pages_count = report.data[0];
 	*pages_left = report.data[1];
-	memcpy(pages, report.data + 2, min(sizeof(report.data), pages_size));
+	memcpy(pages, report.data + 2, min(sizeof(report.data) - 2, pages_size));
 
 	return 0;
 }
@@ -312,7 +312,7 @@ openinput_info_supported_functions(struct ratbag_device *device,
 
 	*functions_count = report.data[0];
 	*functions_left = report.data[1];
-	memcpy(functions, report.data + 2, min(sizeof(report.data), functions_size));
+	memcpy(functions, report.data + 2, min(sizeof(report.data) - 2, functions_size));
 
 	return 0;
 }
